@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "NotebookLM Batch Delete",
+  "version": "3.2",
+  "description": "Batch delete notebooks in Google NotebookLM with a modern UI.",
+  "permissions": [],
+  "host_permissions": [
+    "https://notebooklm.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://notebooklm.google.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
